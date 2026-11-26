@@ -1,0 +1,17 @@
+// Made-up numbers for testing format rules. They are not real registrations.
+export const SAMPLE_INPUT = [
+  'U74999GJ2020PTC123456',
+  'L12345MH2005PLC123456',
+  'u85110ka2012npl054321',
+  '  U72900 DL 2021 OPC 654321  ',
+  'AAB-1234',
+  'xyz9012',
+  'U74999GJ2020PTC12345',
+  'X74999GJ2020PTC123456',
+  'U74999GJ2O20PTC123456',
+  'U74999GJ2020ABC123456',
+  'U74999GJ2999PTC123456',
+  'AB-1234',
+  'AAB-12345',
+  'AAB-1234',
+].join('\n')
